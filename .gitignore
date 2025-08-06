@@ -1,0 +1,12 @@
+# JavaScript dependencies
+node_modules/
+
+# Python virtual environment
+myenv/
+
+# Optional: Python bytecode
+__pycache__/
+*.pyc
+
+# Optional: environment files
+.env
